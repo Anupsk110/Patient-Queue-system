@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Patient Queue System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>🏥 Hospital Patient Queue</h1>
+        <p>Priority-based admission system</p>
+    </header>
+
+    <div class="card">
+        <h2>Add Patient</h2>
+
+        <form id="patientForm">
+            <div class="grid">
+                <input type="text" name="name" placeholder="Patient Name" required>
+                <input type="number" name="age" placeholder="Age" required>
+            </div>
+
+            <input type="text" name="disease" placeholder="Disease" required>
+
+            <select name="priority" required>
+                <option value="">Select Priority</option>
+                <option value="Normal"> Normal</option>
+                <option value="Serious"> Serious</option>
+                <option value="Critical"> Critical</option>
+            </select>
+
+            <button type="submit" class="primary">Add Patient</button>
+        </form>
+    </div>
+
+    <div class="card actions">
+        <button onclick="admitPatient()" class="danger">Admit Patient</button>
+        <button onclick="displayQueue()">View Waiting List</button>
+    </div>
+
+    <div class="card output-card">
+        <h2>System Output</h2>
+        <pre id="output">No action performed yet.</pre>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f4f8;
+    color: #333;
+}
+
+.app {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.grid {
+    display: flex;
+    gap: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button.primary {
+    background: #007bff;
+    color: white;
+}
+
+button.primary:hover {
+    background: #0056b3;
+}
+
+button.danger {
+    background: #dc3545;
+    color: white;
+}
+
+button.danger:hover {
+    background: #b52a37;
+}
+
+.actions button {
+    margin-top: 8px;
+}
+
+.output-card pre {
+    background: #f6f6f6;
+    padding: 12px;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    font-size: 13px;
+}
